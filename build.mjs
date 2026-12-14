@@ -190,7 +190,6 @@ function serviceSchema(meta, canonical) {
       { '@type': 'City', name: 'Nairobi' },
       { '@type': 'Country', name: 'Kenya' },
     ],
-    ...(meta.service.offers ? { offers: meta.service.offers } : {}),
   };
 }
 

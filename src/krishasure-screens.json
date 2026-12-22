@@ -1,5 +1,5 @@
 {
-  "_note": "KrishaSure screenshots for /krishasure/. Titles, captions and alt text are copied exactly from the approved screenshots brief (December 2026). Images live in src/static/assets/img/krishasure/screens/. Keep the blurred areas as they are.",
+  "_note": "KrishaSure screenshots for /krishasure/. Titles, captions and alt text are copied exactly from the approved screenshots brief (December 2026, 28 images). Images live in src/static/assets/img/krishasure/screens/. Keep the blurred areas as they are.",
   "groups": [
     {
       "id": "tickets",
@@ -76,6 +76,12 @@
           "title": "Track contracted hours",
           "caption": "See each client's contracted hours, how many are left this period, and the email address that turns their emails into tickets.",
           "alt": "KrishaSure client organisation card showing 10 hours a month, 10 hours remaining this period, the period start and rollover dates, and the client's support email address."
+        },
+        {
+          "file": "krishasure-client-view.png",
+          "title": "Clients see only their own tickets",
+          "caption": "Each client signs in to their own view and sees only their own tickets, with live status and counts. Nobody else's work is ever shown.",
+          "alt": "KrishaSure dashboard for a client user showing ticket totals for Total, Unassigned, In Progress, Pending and Resolved, a search box, priority and category filters, and a list of that client's own tickets. Names are blurred."
         }
       ]
     },
@@ -160,6 +166,24 @@
           "title": "See what the client already tried",
           "caption": "When someone asks the AI for help before raising a ticket, the agent sees that conversation on the ticket, so nobody repeats the same steps.",
           "alt": "KrishaSure ticket showing status, priority, category and an AI Conversation Before This Ticket Was Filed section with a question and a formatted answer with numbered steps and bullets."
+        },
+        {
+          "file": "krishasure-email-notification.png",
+          "title": "Email in, email out",
+          "caption": "Clients are told by email as their ticket moves along, so nobody has to keep checking a screen.",
+          "alt": "KrishaSure notification email in an inbox with the heading Your Ticket has been Resolved, showing the ticket ID and who resolved it, with a Powered by Krisha Solutions footer. Names and addresses are blurred."
+        },
+        {
+          "file": "krishasure-email-sla-warning.png",
+          "title": "Warned before a ticket breaches",
+          "caption": "KrishaSure emails the team early when a ticket has used most of its SLA, so it can be fixed before it escalates.",
+          "alt": "KrishaSure early warning email with the heading This ticket is close to breaching its SLA, showing the ticket, its category and priority and an Open KrishaSure button. Names and addresses are blurred."
+        },
+        {
+          "file": "krishasure-comments.png",
+          "title": "Keep the conversation with the ticket",
+          "caption": "Comments, attachments and activity stay on the ticket itself, so anyone picking it up sees the whole story.",
+          "alt": "KrishaSure ticket detail panel showing category and priority, an attachment with View and Download buttons, a Comments and Activity section with a comment search box, two time-stamped comments, and a box to add a new comment. Names are blurred."
         }
       ]
     },

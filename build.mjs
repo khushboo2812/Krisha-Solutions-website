@@ -281,7 +281,7 @@ async function krishaSureGallery() {
       const src = `/assets/img/krishasure/screens/${image.file}?v=${await fileHash(file)}`;
       figures.push(
         `<figure class="ks-screen ks-screen--${wide ? 'wide' : 'split'}">` +
-          `<div class="ks-screen__frame"><img src="${src}" alt="${escapeHtml(image.alt)}" width="${size.width}" height="${size.height}" loading="lazy" decoding="async"></div>` +
+          `<div class="ks-screen__frame"><img src="${src}" alt="${escapeHtml(image.alt)}" width="${size.width}" height="${size.height}" style="--w:${size.width}px" loading="lazy" decoding="async"></div>` +
           `<figcaption><span class="ks-screen__title">${escapeHtml(image.title)}</span>${escapeHtml(image.caption)}</figcaption>` +
         `</figure>`,
       );

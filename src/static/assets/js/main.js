@@ -262,3 +262,18 @@
     return div.innerHTML;
   }
 })();
+
+// KrishaSure screenshots: a link to a closed screenshot topic (#screens-...) opens it.
+(() => {
+  const openTopic = (hash) => {
+    if (!hash || !hash.startsWith('#screens-')) return;
+    const topic = document.getElementById(hash.slice(1));
+    if (topic && topic.tagName === 'DETAILS') topic.open = true;
+  };
+  document.addEventListener('click', (event) => {
+    const link = event.target.closest('a[href^="#screens-"]');
+    if (link) openTopic(link.getAttribute('href'));
+  });
+  window.addEventListener('hashchange', () => openTopic(location.hash));
+  openTopic(location.hash);
+})();

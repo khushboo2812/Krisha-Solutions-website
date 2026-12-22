@@ -265,16 +265,13 @@ for (const name of ['dashboard', 'ai_assistant', 'client_portal']) ksShots[name]
 const teamPhotos = {};
 for (const name of ['khushboo']) teamPhotos[name] = await findImage(join(SRC, 'static/assets/img/team'), name);
 
-// KrishaSure screenshots: grouped figures on /krishasure/, from src/krishasure-screens.json.
-// Wide screenshots span the full width; narrower ones sit beside their caption.
+// KrishaSure screenshots: one fold-out group per topic on /krishasure/, from src/krishasure-screens.json.
+// The first group starts open. Wide screenshots span the full width; narrower ones sit beside their caption.
 async function krishaSureGallery() {
   const { groups } = JSON.parse(await readFile(join(SRC, 'krishasure-screens.json'), 'utf8'));
   const dir = join(SRC, 'static/assets/img/krishasure/screens');
-  const nav = [];
   const sections = [];
-  for (const group of groups) {
-    const id = `screens-${group.id}`;
-    nav.push(`<li><a href="#${id}">${escapeHtml(group.title)}</a></li>`);
+  for (const [index, group] of groups.entries()) {
     const figures = [];
     for (const image of group.images) {
       const file = join(dir, image.file);
@@ -283,17 +280,21 @@ async function krishaSureGallery() {
       const wide = size.width / size.height >= 1.8;
       const src = `/assets/img/krishasure/screens/${image.file}?v=${await fileHash(file)}`;
       figures.push(
-        `<figure class="ks-screen ks-screen--${wide ? 'wide' : 'split'}" data-reveal>` +
+        `<figure class="ks-screen ks-screen--${wide ? 'wide' : 'split'}">` +
           `<div class="ks-screen__frame"><img src="${src}" alt="${escapeHtml(image.alt)}" width="${size.width}" height="${size.height}" loading="lazy" decoding="async"></div>` +
           `<figcaption><span class="ks-screen__title">${escapeHtml(image.title)}</span>${escapeHtml(image.caption)}</figcaption>` +
         `</figure>`,
       );
     }
+    const count = group.images.length === 1 ? '1 screen' : `${group.images.length} screens`;
     sections.push(
-      `<div class="ks-screens__group" id="${id}"><h3>${escapeHtml(group.title)}</h3>${figures.join('\n')}</div>`,
+      `<details class="ks-screens__group" id="screens-${group.id}"${index === 0 ? ' open' : ''}>` +
+        `<summary><span class="ks-screens__name">${escapeHtml(group.title)}</span><span class="ks-screens__count">${count}</span><svg class="icon" aria-hidden="true"><use href="#i-chevron"/></svg></summary>` +
+        `<div class="ks-screens__body">${figures.join('\n')}</div>` +
+      `</details>`,
     );
   }
-  return { nav: `<ul class="ks-screens__nav">${nav.join('')}</ul>`, groups: sections.join('\n') };
+  return sections.join('\n');
 }
 const ksGallery = await krishaSureGallery();
 
@@ -328,8 +329,7 @@ const baseVars = {
   ksNavLogo,
   teamPhotos,
   ksShots,
-  ksGalleryNav: ksGallery.nav,
-  ksGalleryGroups: ksGallery.groups,
+  ksGallery,
   ksDemoWhatsappUrl: `${whatsappUrl}?text=${encodeURIComponent('Hello Khushboo, I would like to book a KrishaSure demo.')}`,
   ksDemoEmailHref: contact.email ? `mailto:${contact.email}?subject=${encodeURIComponent('KrishaSure demo')}` : '',
   lastUpdated: today,

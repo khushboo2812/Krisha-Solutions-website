@@ -1284,3 +1284,49 @@ ul.ks-flow li::after { display: none !important; }
   .founder { grid-template-columns: 1fr; }
   .founder__photo { position: static; max-width: 260px; }
 }
+
+/* ---------- KrishaSure screenshots ---------- */
+
+.ks-screens__nav { list-style: none; margin: 0 0 1rem; padding: 0; display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.ks-screens__nav a {
+  display: inline-block;
+  padding: 0.45rem 0.9rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--ks-navy);
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+.ks-screens__nav a:hover { border-color: var(--ks-teal); color: var(--ks-teal-text); }
+.ks-screens__group { padding-top: clamp(2.5rem, 2rem + 2vw, 3.5rem); scroll-margin-top: 90px; }
+.ks-screens__group > h3 {
+  margin-bottom: 1.5rem;
+  padding-bottom: 0.75rem;
+  border-bottom: 2px solid var(--ks-teal);
+  font-size: clamp(1.3rem, 1.15rem + 0.6vw, 1.65rem);
+  color: var(--ks-navy);
+}
+.ks-screen { margin: 0 0 clamp(1.75rem, 1.25rem + 1.5vw, 2.5rem); }
+.ks-screen:last-child { margin-bottom: 0; }
+.ks-screen__frame {
+  padding: clamp(0.5rem, 0.3rem + 0.8vw, 1rem);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-sm);
+}
+.ks-screen__frame img { display: block; width: 100%; height: auto; margin-inline: auto; border-radius: var(--radius-sm); }
+.ks-screen figcaption { margin-top: 0.9rem; max-width: 46rem; color: var(--text); font-size: 0.98rem; line-height: 1.6; }
+.ks-screen__title { display: block; margin-bottom: 0.2rem; font-size: 1.08rem; font-weight: 700; color: var(--ks-navy); }
+
+.ks-screen--split { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(1.25rem, 1rem + 2vw, 3rem); align-items: center; }
+.ks-screen--split .ks-screen__frame img { max-width: 620px; }
+.ks-screen--split figcaption { margin-top: 0; }
+
+@media (max-width: 760px) {
+  .ks-screen--split { grid-template-columns: 1fr; gap: 0; }
+  .ks-screen--split figcaption { margin-top: 0.9rem; }
+  .ks-screens__nav a { font-size: 0.85rem; }
+}

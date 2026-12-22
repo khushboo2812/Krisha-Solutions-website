@@ -1,0 +1,197 @@
+{
+  "_note": "KrishaSure screenshots for /krishasure/. Titles, captions and alt text are copied exactly from the approved screenshots brief (December 2026). Images live in src/static/assets/img/krishasure/screens/. Keep the blurred areas as they are.",
+  "groups": [
+    {
+      "id": "tickets",
+      "title": "Every ticket at a glance",
+      "images": [
+        {
+          "file": "krishasure-dashboard.png",
+          "title": "Every ticket at a glance",
+          "caption": "See every ticket and its status in one place: totals, filters by priority, category and agent, SLA warnings, and a one-click Resolve.",
+          "alt": "KrishaSure admin dashboard with ticket totals for each status, search and filters, and ticket cards showing priority, SLA Breached and Escalated tags, how long each has been open, category, assignee and a Resolve button. Names are blurred."
+        },
+        {
+          "file": "krishasure-resolved-ticket.png",
+          "title": "Resolved tickets",
+          "caption": "Resolved tickets show how long they took, so you can see how fast work is getting done.",
+          "alt": "KrishaSure resolved ticket card showing the ticket reference, category, a via email marker, priority and the time it took to resolve. Names are blurred."
+        }
+      ]
+    },
+    {
+      "id": "service-levels",
+      "title": "Set your service levels",
+      "images": [
+        {
+          "file": "krishasure-business-hours-pending.png",
+          "title": "Business hours and pending tickets",
+          "caption": "Count SLA time only inside your support hours, and choose when a client is reminded — and when a ticket closes itself — if they never reply.",
+          "alt": "KrishaSure settings screen showing working days and hours with a time zone, and a Pending Tickets section with reminder and automatic-close days."
+        },
+        {
+          "file": "krishasure-sla-rule.png",
+          "title": "SLA rules",
+          "caption": "Set the maximum hours to resolve a ticket by priority, category or client organisation — or choose no limit.",
+          "alt": "KrishaSure Add SLA Rule dialog with priority, category and client organisation choices and a maximum hours to resolve field."
+        },
+        {
+          "file": "krishasure-assignment-escalation.png",
+          "title": "Assignment and escalation",
+          "caption": "New tickets go to the least busy agent with the right skill, and move up a level automatically when an SLA is breached.",
+          "alt": "KrishaSure Assignment and Escalation table showing, for each priority, the starting level, whether to escalate on breach and the highest level."
+        },
+        {
+          "file": "krishasure-agent-levels.png",
+          "title": "Agent levels",
+          "caption": "Name your team's levels and put them in order. Escalation moves a ticket up the list.",
+          "alt": "KrishaSure Agent Levels list with Junior and Senior levels, the number of agents in each, and buttons to reorder, rename or delete."
+        }
+      ]
+    },
+    {
+      "id": "organise",
+      "title": "Organise your work",
+      "images": [
+        {
+          "file": "krishasure-categories.png",
+          "title": "Categories",
+          "caption": "Organise tickets with categories that match the way you support your clients. Categories also drive which agents a ticket is routed to.",
+          "alt": "KrishaSure Categories list showing four example support categories with an Add Category button."
+        }
+      ]
+    },
+    {
+      "id": "clients",
+      "title": "Set up your clients",
+      "images": [
+        {
+          "file": "krishasure-add-client-organisation.png",
+          "title": "Add a client organisation",
+          "caption": "Add each client as an organisation, and set up their contracted support hours, how they reset and what happens to overtime.",
+          "alt": "KrishaSure Add Client Organization dialog with a name, a contracted support hours option, contracted hours, reset period, overtime handling and a contract end date."
+        },
+        {
+          "file": "krishasure-client-hours.png",
+          "title": "Track contracted hours",
+          "caption": "See each client's contracted hours, how many are left this period, and the email address that turns their emails into tickets.",
+          "alt": "KrishaSure client organisation card showing 10 hours a month, 10 hours remaining this period, the period start and rollover dates, and the client's support email address."
+        }
+      ]
+    },
+    {
+      "id": "people",
+      "title": "Bring your people on",
+      "images": [
+        {
+          "file": "krishasure-add-client-user.png",
+          "title": "Add a client user",
+          "caption": "Add your clients' people to their own organisation, so each person sees only the tickets they raised.",
+          "alt": "KrishaSure Add New User dialog with full name, email address, role set to Client, and a client organisation selector."
+        },
+        {
+          "file": "krishasure-add-agent.png",
+          "title": "Add an agent",
+          "caption": "Add an agent in one step: set their level, who they report to, and the skills they handle.",
+          "alt": "KrishaSure Add New User dialog for an agent with name, email, role, level, a Reports to selector and skill checkboxes."
+        },
+        {
+          "file": "krishasure-manage-agent.png",
+          "title": "Manage each person",
+          "caption": "Manage each person from one place: edit skills and name, send a password reset, deactivate or remove them.",
+          "alt": "KrishaSure user card for an agent with buttons for Edit Skills, Edit Name, Send Password Reset, Deactivate and Remove from Company. The name and email address are blurred."
+        },
+        {
+          "file": "krishasure-reports-to.png",
+          "title": "Who reports to whom",
+          "caption": "Choose who each agent reports to, so managers can follow their team's tickets and see how the team is doing.",
+          "alt": "KrishaSure Edit Agent Details dialog with a level, a Reports to selector (the name is blurred), and skill checkboxes."
+        }
+      ]
+    },
+    {
+      "id": "managers",
+      "title": "Managers see their team",
+      "images": [
+        {
+          "file": "krishasure-manager-view.png",
+          "title": "Managers see their team",
+          "caption": "Managers see their own tickets and their team's tickets in two clear sections, and can filter by person.",
+          "alt": "KrishaSure ticket dashboard for a manager showing ticket totals, a filter set to Me and my team, and separate sections for My tickets and My team's tickets. Names are blurred."
+        },
+        {
+          "file": "krishasure-team-performance.png",
+          "title": "See how the team is doing",
+          "caption": "Managers get their own numbers and a performance card for each person who reports to them.",
+          "alt": "KrishaSure My Performance page for a manager with resolved, open, average resolution and hours tiles, and My Team's Performance cards showing resolved, open, average resolution time, SLA breach rate and hours for each team member. Names are blurred."
+        },
+        {
+          "file": "krishasure-team-volume.png",
+          "title": "Follow the team's workload",
+          "caption": "Managers can see how many tickets their team receives and resolves over time.",
+          "alt": "KrishaSure Team Ticket Volume Trend line chart comparing tickets created and tickets resolved by the team over several weeks."
+        },
+        {
+          "file": "krishasure-team-sla.png",
+          "title": "Track the team's service levels",
+          "caption": "Managers can see how often their team resolves tickets inside the SLA, day by day.",
+          "alt": "KrishaSure Team SLA Compliance Trend line chart showing the percentage of the team's tickets resolved within their SLA on each day over several weeks."
+        }
+      ]
+    },
+    {
+      "id": "tickets-flow",
+      "title": "Raise and resolve tickets",
+      "images": [
+        {
+          "file": "krishasure-raise-a-ticket.png",
+          "title": "Raise a ticket",
+          "caption": "Describe the issue, attach files, and (on plans that include AI) get a suggested fix before submitting.",
+          "alt": "KrishaSure ticket form with title, description, file attachments, a Get AI Suggestion button, and client, category and priority selectors."
+        },
+        {
+          "file": "krishasure-ticket-detail.png",
+          "title": "Everything about a ticket in one place",
+          "caption": "See the status, priority, who raised it and who is handling it, plus attachments and comments, and the client's remaining contract hours.",
+          "alt": "KrishaSure ticket detail panel showing status, priority, raised by, assigned to, created and resolved times, attachments, a comments box and a green line with the client's remaining contract hours. Names are blurred."
+        },
+        {
+          "file": "krishasure-ai-conversation.png",
+          "title": "See what the client already tried",
+          "caption": "When someone asks the AI for help before raising a ticket, the agent sees that conversation on the ticket, so nobody repeats the same steps.",
+          "alt": "KrishaSure ticket showing status, priority, category and an AI Conversation Before This Ticket Was Filed section with a question and a formatted answer with numbered steps and bullets."
+        }
+      ]
+    },
+    {
+      "id": "reports",
+      "title": "Report on your service",
+      "images": [
+        {
+          "file": "krishasure-agent-performance.png",
+          "title": "Agent performance",
+          "caption": "See each agent's resolved and open tickets, average resolution time, hours logged and tickets waiting on the client.",
+          "alt": "KrishaSure Reports page with ticket totals and an Agent Performance list showing, for each agent, resolved and open tickets, average resolution time, SLA breach rate and hours logged. Names are blurred."
+        },
+        {
+          "file": "krishasure-ticket-volume.png",
+          "title": "Ticket volume",
+          "caption": "Track tickets created against tickets resolved over any period, by day, week or month.",
+          "alt": "KrishaSure Ticket Volume Trend line chart comparing tickets created and tickets resolved over time."
+        },
+        {
+          "file": "krishasure-sla-compliance.png",
+          "title": "SLA compliance over time",
+          "caption": "Watch the share of tickets resolved inside their SLA, day by day, and spot the days it slipped.",
+          "alt": "KrishaSure SLA Compliance Trend line chart showing the percentage of tickets resolved within their SLA on each day over several weeks."
+        },
+        {
+          "file": "krishasure-open-by-age.png",
+          "title": "Open tickets by age",
+          "caption": "Spot the oldest open tickets at a glance, and which ones have breached their SLA.",
+          "alt": "KrishaSure Open Tickets by Age list showing each open ticket with its priority, how long it has been open and an SLA Breached tag. Assignee names are blurred."
+        }
+      ]
+    }
+  ]
+}

@@ -95,6 +95,12 @@ automatically. Use these file names (svg, png, webp or jpg):
 
 Missing screenshots are simply left out, so the page never shows empty placeholders.
 
+**Screenshot gallery.** The "See KrishaSure in action" section shows the approved screenshots in
+`src/static/assets/img/krishasure/screens/`, grouped and captioned from `src/krishasure-screens.json`
+(titles, captions and alt text copied exactly from the approved screenshots brief). To add, remove or
+reorder a screenshot, edit that JSON file; the build stops if a listed image is missing. Names and email
+addresses in the screenshots are blurred on purpose: keep the images as supplied.
+
 **KrishaSure copy rules:** only describe features that are built. Not built, so never claim:
 WhatsApp or SMS alerts, Microsoft / Office 365 sign-in, bulk user import, internal-only notes,
 built-in ERP integration, per-client reports in the dashboard, a mobile app, or any uptime,
